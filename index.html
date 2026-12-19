@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roleta de sorteios para nomes: cole a lista, gire e sorteie sem repetição. Ideal para amigo secreto, brindes e dinâmicas.">
+  <title>Roleta de Sorteios para Nomes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+    <header class="cabecalho">
+      <h1>🎡 Roleta de Sorteios para Nomes</h1>
+      <p class="subtitulo">Cole os nomes, gire a roleta e sorteie sem repetição — perfeita para amigo secreto, brindes e dinâmicas.</p>
+    </header>
+
+    <section class="palco" aria-label="Roleta">
+      <div class="roleta-wrap">
+        <div class="ponteiro" aria-hidden="true"></div>
+        <canvas id="roleta" width="520" height="520" aria-label="Roleta com os nomes da lista"></canvas>
+        <button id="btn-girar" class="btn-girar" type="button">GIRAR</button>
+      </div>
+
+      <p id="resultado" class="resultado" aria-live="polite">Pronto para sortear!</p>
+      <p class="dica">Dica: aperte <kbd>Espaço</kbd> para girar.</p>
+    </section>
+
+    <section class="painel" aria-label="Lista de nomes e controles">
+      <div class="campo">
+        <label for="nomes">Nomes (um por linha)</label>
+        <textarea id="nomes" rows="6" spellcheck="false"
+          placeholder="Ana&#10;Bruno&#10;Carla&#10;Diego">Ana
+Bruno
+Carla
+Diego
+Elisa
+Felipe
+Gabi
+Hugo</textarea>
+        <p class="contador"><span id="contador">0</span> nome(s) na roleta</p>
+      </div>
+
+      <div id="aviso-duplicados" class="aviso" hidden>
+        <p>⚠️ Nomes repetidos: <strong id="lista-duplicados"></strong></p>
+        <button id="btn-remover-duplicados" class="btn btn-aviso" type="button">Remover repetidos</button>
+      </div>
+
+      <div class="acoes">
+        <button id="btn-embaralhar" class="btn" type="button">🔀 Embaralhar</button>
+        <button id="btn-reiniciar" class="btn" type="button">↩️ Reiniciar sorteio</button>
+        <button id="btn-som" class="btn" type="button" aria-pressed="true">🔊 Som ligado</button>
+        <button id="btn-limpar" class="btn btn-perigo" type="button">🗑️ Limpar</button>
+      </div>
+
+      <div class="historico">
+        <h2>Histórico de sorteados</h2>
+        <p id="historico-vazio" class="historico-vazio">Ninguém foi sorteado ainda.</p>
+        <ol id="historico-lista"></ol>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-limpar" class="modal-fundo" hidden>
+    <div class="modal" role="alertdialog" aria-modal="true" aria-labelledby="modal-titulo" aria-describedby="modal-texto">
+      <h2 id="modal-titulo">Limpar tudo?</h2>
+      <p id="modal-texto">Isso apaga a lista de nomes e o histórico de sorteados. Você poderá desfazer logo em seguida.</p>
+      <div class="modal-acoes">
+        <button id="btn-cancelar-limpar" class="btn" type="button">Cancelar</button>
+        <button id="btn-confirmar-limpar" class="btn btn-perigo" type="button">Limpar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-desfazer" class="toast" hidden>
+    <span>Lista e histórico limpos.</span>
+    <button id="btn-desfazer" type="button">Desfazer</button>
+    <button id="btn-fechar-toast" type="button" aria-label="Fechar aviso">✕</button>
+  </div>
+
+  <canvas id="confete" aria-hidden="true"></canvas>
+
+  <script src="logica.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

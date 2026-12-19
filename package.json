@@ -1,0 +1,1 @@
+{"author":"Gianlucas Santos","description":"Roleta de sorteios para nomes em HTML, CSS e JavaScript puros, sem dependências.","license":"MIT","name":"roleta-de-sorteios","private":true,"scripts":{"test":"node --test"},"version":"1.0.0"}

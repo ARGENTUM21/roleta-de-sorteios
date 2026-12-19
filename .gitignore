@@ -1,0 +1,12 @@
+# Dependências (o projeto não tem nenhuma, mas fica o registro)
+node_modules/
+
+# Logs e arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
