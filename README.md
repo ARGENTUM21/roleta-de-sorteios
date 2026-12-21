@@ -1,6 +1,8 @@
 # 🎡 Roleta de Sorteios para Nomes
 
-[![testes](https://github.com/ARGENTUM21/roleta-de-sorteios/actions/workflows/testes.yml/badge.svg)](https://github.com/ARGENTUM21/roleta-de-sorteios/actions/workflows/testes.yml)
+![Roleta de Sorteios](docs/capa.svg)
+
+[![testes](https://github.com/ARGENTUM21/roleta-de-sorteios/actions/workflows/testes.yml/badge.svg)](https://github.com/ARGENTUM21/roleta-de-sorteios/actions/workflows/testes.yml) ![licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green) ![testes](https://img.shields.io/badge/testes-28%20testes-brightgreen)
 
 Roleta de nomes simples e divertida para sorteios sem repetição: amigo
 secreto, brindes, dinâmicas de sala de aula, quem paga o café… Cole a
