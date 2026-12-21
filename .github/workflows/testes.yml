@@ -1,9 +1,9 @@
-name: testes
+name: CI
 on:
   push:
   pull_request:
 jobs:
-  testes:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -11,3 +11,16 @@ jobs:
         with:
           node-version: 20
       - run: node --test
+
+
+
+
+
+
+
+
+
+
+
+
+
